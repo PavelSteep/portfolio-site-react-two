@@ -327,7 +327,7 @@ section,
 /* BLOG */
 .blog_section{
   padding:80px 0 136px;
-  background:url(../assets/blog/reviews-bg.jpg) center no-repeat;
+  background:url(../assets/blog/reviews-bg.png) center no-repeat;
   background-size:cover;
   background-attachment:fixed;
 }
