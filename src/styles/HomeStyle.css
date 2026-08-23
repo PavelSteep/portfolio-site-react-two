@@ -1,11 +1,37 @@
 /* About */
 .about_section{
   padding-top:87px;
-  padding-bottom:318px;
-  background:url(../assets/about/about-1.png) center no-repeat;
+  padding-bottom:200px;
+  background:url(../assets/about/about-1.png) center no-repeat !important;
   background-size:cover;
   width:100%;
 }
+
+/* Десктоп */
+@media (min-width: 1024px) {
+  .about_section {
+    background-size: cover !important;
+  }
+}
+
+/* Планшеты */
+@media (max-width: 768px) {
+  .about_section {
+    background-size: contain;
+    padding-bottom: 150px;
+  }
+}
+
+/* Самые маленькие телефоны */
+@media (max-width: 480px) {
+  .about_section {
+    background-size: contain !important;
+    padding-top: 40px;     /* уменьшаем верхний отступ */
+    padding-bottom: 100px; /* уменьшаем нижний */
+    background-position: top center; /* можно сместить вверх */
+  }
+}
+
 
 .about_section h2{
   font-size:56px;
@@ -326,11 +352,36 @@ section,
 
 /* BLOG */
 .blog_section{
-  padding:80px 0 136px;
+  padding: clamp(40px, 8vw, 136px) 0;
   background:url(../assets/blog/reviews-bg.png) center no-repeat;
   background-size:cover;
   background-attachment:fixed;
 }
+
+@media (min-width: 1024px) {
+  .blog_section {
+    background-size: cover;
+    background-attachment: fixed;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog_section {
+    background-size: contain;
+    background-attachment: scroll;
+    padding: 60px 0 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog_section {
+    background-size: contain;
+    background-attachment: scroll;
+    background-position: top center;
+    padding: 40px 0 80px;
+  }
+}
+
 
 .blog_section .user_img{
   display: flex;
@@ -582,13 +633,39 @@ footer .copy_right ul li:last-child::after{
 
 /* Параллакс фон */
 .bg_parallax {
+  min-height: clamp(60vh, 80vh, 100vh);
   background: url('../assets/promotion/parallax-bg.png') center no-repeat;
   background-size: cover;
   background-attachment: fixed;
-  min-height: 100vh;   /* чтобы занимал весь экран */
+  /* min-height: 100vh; */
   width: 100%;
   position: relative;
 }
+
+@media (min-width: 1024px) {
+  .bg_parallax {
+    background-size: cover;
+    background-attachment: fixed;
+  }
+}
+
+@media (max-width: 768px) {
+  .bg_parallax {
+    background-size: contain;
+    background-attachment: scroll;
+    min-height: 70vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .bg_parallax {
+    background-size: contain;
+    background-attachment: scroll;
+    background-position: top center;
+    min-height: 60vh;
+  }
+}
+
 
 .bg_parallax::after {
   content: "";

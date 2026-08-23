@@ -2,7 +2,7 @@ import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import heroImage from '../../assets/hero/hero-1.png'; // 👈 импорт фона
-import Burger from '../../assets/hero/hero-2.png';     // картинка для блока
+// import aboutImage from '../../assets/about/about-1.png';     // картинка для блока
 
 function Section1() {
   return (
