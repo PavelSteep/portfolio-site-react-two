@@ -50,6 +50,7 @@ function Section4(){
           backgroundPosition: 'center',
           minHeight: '100vh',
           width: '100%',
+          position: 'relative'
         }}
       ></section>
       

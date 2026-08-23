@@ -32,11 +32,11 @@ function Section6(){
               </Carousel.Caption>
             </Carousel.Item>
             <Carousel.Item>
-              <Carousel.Caption className="d-flex flex-column align-items-center">
+              <Carousel.Caption className="d-flex flex-column align-items-center text-white">
                 <div className="user_img">
                   <img src={User2} alt="user-2" className="img-fluid" />
                 </div>
-                <p>
+                <p className="text-white">
                  Great character design with clean topology and expressive textures.
                  <br/>
                 </p>
@@ -54,7 +54,7 @@ function Section6(){
                 <div className="user_img">
                   <img src={User3} alt="user-3" className="img-fluid" />
                 </div>
-                <p>
+                <p className="text-white">
                   The props and assets are game ready and optimized. <br/>
                 </p>
                 <div className="item_rating">
@@ -71,7 +71,7 @@ function Section6(){
                 <div className="user_img">
                   <img src={User4} alt="user-4" className="img-fluid" />
                 </div>
-                <p>
+                <p className="text-white">
                  Lighting and rendering are impressive — every scene feels cinematic.
                  <br/>
                 </p>

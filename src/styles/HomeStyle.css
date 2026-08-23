@@ -352,11 +352,30 @@ section,
 
 /* BLOG */
 .blog_section{
+  position: relative;
   padding: clamp(40px, 8vw, 136px) 0;
   background:url(../assets/blog/reviews-bg.png) center no-repeat;
   background-size:cover;
   background-attachment:fixed;
 }
+
+.blog_section::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+.blog_section .carousel-caption {
+  position: relative;
+  z-index: 2; /* текст выше overlay */
+}
+
+.blog_section .carousel-caption .text-white {
+  color: #fff !important;
+}
+
 
 @media (min-width: 1024px) {
   .blog_section {
@@ -402,22 +421,25 @@ section,
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: rgba(0,0,0,0.5);
-  padding: 10px;
-  border-radius: 5px;
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  color: #fff !important;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+  border-radius: 8px;
   position:static;
   max-width:1200px;
   margin:0 auto;
 }
 
 .blog_section .carousel-caption p{
-  color: black;
+  color: #fff !important;
   font-size:28px;
   line-height:1.5;
   font-weight:400;
   padding:0 14%;
   text-align: center;
 }
+
 
 .blog_section .carousel-control-next, 
 .blog_section .carousel-control-prev{
