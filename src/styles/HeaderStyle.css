@@ -1,14 +1,24 @@
+/* Центрируем заголовок и текст */
+.menu_block h1,
+.menu_block p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* Navbar */
 nav .navbar-brand img{
   width:auto;
   max-height:90px;
 }
-
-nav.navbar{
-  position:absolute;
-  width:100%;
-  background:transparent !important;
-  z-index:1111;
+nav.navbar {
+  position: absolute;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15) !important; /* светлый прозрачный фон */
+  backdrop-filter: blur(8px);                        /* эффект стекла */
+  -webkit-backdrop-filter: blur(8px);               /* поддержка Safari */
+  z-index: 1111;
+  border-bottom: 1px solid rgba(255,255,255,0.2);   /* тонкая линия для аккуратности */
 }
 
 nav.navbar.sticky{
@@ -18,18 +28,19 @@ nav.navbar.sticky{
   background-color:var(--light-white);
 }
 
-nav .nav-link{
-  display:inline-flex;
-  align-items:center;
-  color:var(--white);
-  padding:0 18px;
-  font-size:1.125rem;
-  font-weight:500;
-  font-family:var(--oswald);
+nav .nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 18px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-family: var(--oswald);
+  color: #fff !important;                 /* белый текст */
+  text-shadow: 0 0 4px rgba(0,0,0,0.6);   /* лёгкая тень для читаемости */
 }
 
-nav .nav-link:hover{
-  color:var(--yellow);
+nav .nav-link:hover {
+  color: var(--yellow) !important;        /* подсветка при наведении */
 }
 
 nav .cart{
@@ -144,5 +155,41 @@ nav .navbar-collapse{
 @media (max-width:992px){
   nav.navbar, nav .navbar-nav{
     background:var(--light-white) !important;
+  }
+}
+
+/* Адаптация для планшета и мобильного */
+@media (max-width: 992px) {
+  .menu_gallery {
+    flex-direction: column;   /* картинки в колонку */
+    align-items: center;      /* центрируем */
+  }
+
+  .menu_gallery div {
+    margin-bottom: 20px;
+  }
+
+  .menu_block h1 {
+    font-size: 36px;          /* уменьшаем заголовок */
+  }
+
+  .menu_block p {
+    font-size: 16px;
+    padding: 0 10px;          /* добавляем отступы */
+  }
+}
+
+@media (max-width: 576px) {
+  .menu_block h1 {
+    font-size: 28px;
+  }
+
+  .menu_block p {
+    font-size: 14px;
+  }
+
+  .menu_gallery img {
+    width: 100%;              /* картинка на всю ширину */
+    max-width: 320px;         /* но не больше 320px */
   }
 }

@@ -1,0 +1,62 @@
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: zoom-out;
+  z-index: 999;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.menu_gallery {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;   /* центрируем по горизонтали */
+  align-items: flex-start;   /* выравниваем верхушки */
+  text-align: center;        /* подписи под картинками по центру */
+}
+
+.menu_gallery div {
+  flex: 0 1 300px;           /* фиксируем ширину блока */
+  margin: 0 auto;            /* центрируем каждый блок */
+}
+
+.menu_block {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;   /* центрируем весь текст */
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+.menu_block h1,
+.menu_block p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+@media (max-width: 768px) {
+  .menu_gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+

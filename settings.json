@@ -1,0 +1,18 @@
+{
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+  "cSpell.language": "en,ru",
+  "cSpell.enableFiletypes": [
+    "javascript",
+    "typescript",
+    "json",
+    "html",
+    "css",
+    "markdown"
+  ]
+}
