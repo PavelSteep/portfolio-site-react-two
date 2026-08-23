@@ -18,8 +18,10 @@ function Layout({ children }) {
     >
       <Header />
       <main style={{ flex: 1 }}>{children}</main>
-      {/* футер показываем везде, кроме /menu и /blog */}
-      {location.pathname !== "/menu" && location.pathname !== "/blog" && <Footer />}
+      {/* футер показываем везде, кроме /menu, /blog и /about */}
+      {location.pathname !== "/menu" &&
+       location.pathname !== "/blog" &&
+       location.pathname !== "/about" && <Footer />}
     </div>
   );
 }
