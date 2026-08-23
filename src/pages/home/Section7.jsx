@@ -11,7 +11,7 @@ function Section7(){
             <h4>Check My Portfolio</h4>
             <h2>See My Latest 3D Works!</h2>
              <a 
-               href="https://www.artstation.com/pavel39223" 
+               href="https://bpv535.artstation.com/" 
                target="_blank" 
                rel="noopener noreferrer" 
                className="btn_red"

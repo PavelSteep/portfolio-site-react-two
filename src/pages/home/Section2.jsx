@@ -2,25 +2,25 @@ import React from 'react';
 import {Link} from 'react-router-dom';
 import {Container, Row, Col} from 'react-bootstrap';
 import '../../styles/HomeStyle.css';
-import Pizza from '../../assets/about/pizza.png';
-import Salad from '../../assets/about/salad.png';
-import Delivery from '../../assets/about/delivery-bike.png';
+import Сosmos from '../../assets/about/archer.png';
+import Hous from '../../assets/about/hous.png';
+import Castle from '../../assets/about/castle.png';
 
 
 // about-card-data
 const aboutData = [
   {
-    image:Pizza,
+    image:Сosmos,
     title:'Character Design',
     text:'Creating unique characters with detailed anatomy, textures, and expressive features that bring stories to life.'
   },
   {
-    image:Salad,
+    image:Hous,
     title:'Environment Modeling',
     text:'Building immersive scenes and environments — from architecture to landscapes — with a focus on lighting and composition.'
   },
   {
-    image:Delivery,
+    image:Castle,
     title:'Props & Assets',
     text:'Designing props and assets for games and animation: weapons, furniture, vehicles, and other elements that add realism.'
   },

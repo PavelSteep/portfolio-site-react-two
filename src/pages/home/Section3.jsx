@@ -1,14 +1,14 @@
 import React from 'react';
 import {Container, Row, Col} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
-import Image1 from '../../assets/menu/burger-1.png';
-import Image2 from '../../assets/menu/burger-2.png';
-import Image3 from '../../assets/menu/burger-3.png';
-import Image4 from '../../assets/menu/burger-4.png';
-import Image5 from '../../assets/menu/burger-5.png';
-import Image6 from '../../assets/menu/burger-6.png';
-import Image7 from '../../assets/menu/burger-7.png';
-import Image8 from '../../assets/menu/burger-8.png';
+import Image1 from '../../assets/menu/cossack-1.png';
+import Image2 from '../../assets/menu/cossack-2.png';
+import Image3 from '../../assets/menu/cossack-3.png';
+import Image4 from '../../assets/menu/cossack-4.png';
+import Image5 from '../../assets/menu/cossack-5.png';
+import Image6 from '../../assets/menu/cossack-6.png';
+import Image7 from '../../assets/menu/cossack-7.png';
+import Image8 from '../../assets/menu/cossack-8.png';
 import Cards from '../../components/Layouts/Cards';
 
 
@@ -17,7 +17,7 @@ const burgerData = [
     id:'0001',
     image:Image1,
     title:'Character 3D low poly',
-    paragraph:'Saber of the European Cossack',
+    paragraph:'Saber of the Cossack brown',
     rating:5,
     price:2026
   },
@@ -25,7 +25,7 @@ const burgerData = [
     id:'0002',
     image:Image2,
     title:'Character 3D low poly',
-    paragraph:'Rifle of the European Cossack',
+    paragraph:'Saber of the Cossack brown mesh',
     rating:5,
     price:2026
   },
@@ -33,7 +33,7 @@ const burgerData = [
     id:'0003',
     image:Image3,
     title:'Character 3D low poly',
-    paragraph:'Rifle of the European Cossack',
+    paragraph:'Musket of the Cossack blue',
     rating:5,
     price:2026
   },
@@ -41,7 +41,7 @@ const burgerData = [
     id:'0004',
     image:Image4,
     title:'Character 3D low poly',
-    paragraph:'Saber of the European Cossack',
+    paragraph:'Musket of the Cossack blue mesh',
     rating:5,
     price:2026
   },
@@ -49,7 +49,7 @@ const burgerData = [
     id:'0005',
     image:Image5,
     title:'Low poly 3D model',
-    paragraph:'Saber of the European Cossack',
+    paragraph:'Musket of the Cossack green',
     rating:5,
     price:2026
   },
@@ -57,7 +57,7 @@ const burgerData = [
     id:'0006',
     image:Image6,
     title:'Low poly 3D model',
-    paragraph:'Musket of the European Cossack',
+    paragraph:'Musket of the Cossack green mesh',
     rating:5,
     price:2026
   },
@@ -65,7 +65,7 @@ const burgerData = [
     id:'0007',
     image:Image7,
     title:'Low poly 3D model',
-    paragraph:'RenderArtilleryCannon',
+    paragraph:'Cossack red',
     rating:5,
     price:2026
   },
@@ -73,7 +73,7 @@ const burgerData = [
     id:'0008',
     image:Image8,
     title:'Low poly 3D model',
-    paragraph:'Horse of the European Cossack',
+    paragraph:'Cossack red mesh',
     rating:5,
     price:2026
   },
@@ -133,7 +133,7 @@ function Section3(){
     <div className="ads_box ads_img1">
       <a
         className="btn_red"
-        href="https://www.artstation.com/community/projects/rlglwJ/edit"
+        href="https://bpv535.artstation.com/projects/kw4Vmy"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -146,7 +146,7 @@ function Section3(){
     <div className="ads_box ads_img2">
       <a
         className="btn_red"
-        href="https://www.artstation.com/community/projects/y4doN9/edit"
+        href="https://bpv535.artstation.com/projects/EYLNKK"
         target="_blank"
         rel="noopener noreferrer"
       >
