@@ -22,7 +22,7 @@ function App() {
         }
       >
         <Routes>
-          <Route path="/" element={<Layout><Home /></Layout>} />
+          <Route path="/" element={<Home />} />
           <Route path="/about" element={<Layout><About /></Layout>} />
           <Route path="/contact" element={<Layout><Contact /></Layout>} />
           <Route path="/menu" element={<Layout><Menu /></Layout>} />
