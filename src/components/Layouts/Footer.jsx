@@ -92,8 +92,27 @@ function Footer() {
                     </span>
                   </li>
                   <li><Link to="/about">About us</Link></li>
-                  <li><Link to="/terms">Terms of use</Link></li>
-                  <li><Link to="/privacy">Privacy Policy</Link></li>
+                  <li>
+                    <a 
+                      href="/resume/Biriukov-Pavlo-3D-Artist.pdf" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="btn btn-secondary"
+                    >
+                      View Resume
+                    </a>
+                  </li>
+                  <li>
+                    <a 
+                      href="/resume/Biriukov-Pavlo-3D-Artist.pdf" 
+                      download="Pavlo-Biriukov-Resume.pdf" 
+                      className="btn btn-primary"
+                    >
+                      Download Resume
+                    </a>
+                  </li>
+
+                  
                 </ul>
               </div>
             </Col>
