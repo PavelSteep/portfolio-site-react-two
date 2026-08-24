@@ -378,7 +378,7 @@ section,
 }
 
 
-/* BLOG */
+/* BLOG Section6 */
 .blog_section{
   position: relative;
   padding: clamp(40px, 8vw, 136px) 0;
@@ -438,10 +438,10 @@ section,
 }
 
 .blog_section .user_img img{
-  width:150px;
-  height:150px;
+  width:100px;
+  height:auto;
   border-radius:50%;
-  object-fit:cover;
+  object-fit:contain;
 }
 
 .blog_section .carousel-caption{
@@ -457,6 +457,7 @@ section,
   position:static;
   max-width:1200px;
   margin:0 auto;
+   padding-top: 40px; /* чтобы картинка не прилипала к краю */
 }
 
 .blog_section .carousel-caption p{
@@ -497,6 +498,21 @@ section,
 .blog_section .carousel-indicators{
   bottom:-40px;
 }
+
+@media (max-width: 480px) {
+  .blog_section .user_img img {
+    width: 80px;
+    margin-top: 10px; /* добавить отступ сверху */
+  }
+}
+
+@media (max-width: 480px) {
+  .blog_section .carousel-caption {
+    max-height: none; /* убираем ограничение */
+    padding: 20px 10px;
+  }
+}
+
 
 /* CONTACT */
 .contact_section{
