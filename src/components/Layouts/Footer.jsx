@@ -97,7 +97,7 @@ function Footer() {
                       href="/resume/Biriukov-Pavlo-3D-Artist.pdf" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="btn btn-secondary"
+                      className="btn btn-secondary w-100 mb-2"
                     >
                       View Resume
                     </a>
@@ -106,7 +106,7 @@ function Footer() {
                     <a 
                       href="/resume/Biriukov-Pavlo-3D-Artist.pdf" 
                       download="Pavlo-Biriukov-Resume.pdf" 
-                      className="btn btn-primary"
+                      className="btn btn-primary w-100"
                     >
                       Download Resume
                     </a>

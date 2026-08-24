@@ -517,9 +517,11 @@ footer .calling{
   font-weight:700;
 }
 
-footer ul{
+footer .copy_right ul{
   display:flex;
+  flex-wrap:wrap; /*перенос элементов на новую строку при необходимости*/
   justify-content:center;
+  gap: 10px; /*расстояние между элементами*/
 }
 
 footer ul li{
@@ -615,6 +617,31 @@ footer .copy_right ul li:last-child::after{
 .socials{
   list-style:none;
   padding-left:0;
+}
+
+footer .copy_right ul li a.btn {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  text-align: center;
+}
+
+
+@media (max-width: 576px) {
+  footer .copy_right ul {
+    flex-direction: column; /* вертикально */
+    align-items: center;
+  }
+
+  footer .copy_right ul li {
+    border-right: none; /* убираем разделители */
+    margin: 5px 0;
+    padding: 0;
+  }
+
+  footer .copy_right ul li::after {
+    content: none; /* убираем | */
+  }
 }
 
 /* Параллакс */
