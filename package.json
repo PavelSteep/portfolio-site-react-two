@@ -32,6 +32,6 @@
     "globals": "^17.6.0"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   }
 }
