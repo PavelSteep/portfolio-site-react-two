@@ -88,7 +88,7 @@ function Footer() {
                 <ul>
                   <li>
                     <span>
-                      © 2026 <i>Biriukov Pavlo</i> 3D Artist Portfolio
+                      © 2027 <i>Biriukov Pavlo</i> 3D Artist Portfolio
                     </span>
                   </li>
                   <li><Link to="/about">About us</Link></li>
