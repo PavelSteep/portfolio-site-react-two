@@ -88,13 +88,13 @@ function Footer() {
                 <ul>
                   <li>
                     <span>
-                      © 2027 <i>Biriukov Pavlo</i> 3D Artist Portfolio
+                      © 2027 <i>Pavlo Biriukov</i> 3D Artist Portfolio
                     </span>
                   </li>
                   <li><Link to="/about">About us</Link></li>
                   <li>
                     <a 
-                      href="/resume/Biriukov-Pavlo-3D-Artist.pdf" 
+                      href="/resume/Pavlo-Biriukov-3D-Artist.pdf" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="btn btn-secondary w-100 mb-2"
@@ -104,7 +104,7 @@ function Footer() {
                   </li>
                   <li>
                     <a 
-                      href="/resume/Biriukov-Pavlo-3D-Artist.pdf" 
+                      href="/resume/Pavlo-Biriukov-3D-Artist.pdf" 
                       download="Pavlo-Biriukov-Resume.pdf" 
                       className="btn btn-primary w-100"
                     >

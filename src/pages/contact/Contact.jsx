@@ -25,8 +25,8 @@ function Contact() {
 
     {
       label: 'WhatsApp',
-      href: 'https://wa.me/380664637942',
-      copy: '+380664637942',
+      href: 'https://wa.me/380502843776',
+      copy: '+380502843776',
     },
   ];
 
