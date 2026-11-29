@@ -47,8 +47,8 @@ function Footer() {
                 <h5>Contact me</h5>
                 <p>My number phone</p>
                 <p>
-                  <a href="tel:+380664637942" className="calling">
-                    {/* 066-463-7942 */}
+                  <a href="tel:+380502843776" className="calling">
+                    {/* 050-284-37-76 */}
                   </a>
                 </p>
               </div>
@@ -64,7 +64,7 @@ function Footer() {
                     </a>
                   </li>
                   <li>
-                    <a href="https://wa.me/380664637942" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/+380502843776" target="_blank" rel="noopener noreferrer">
                       <i className="bi bi-whatsapp"></i>
                     </a>
                   </li>
